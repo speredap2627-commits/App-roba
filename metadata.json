@@ -1,0 +1,6 @@
+{
+  "name": "RitmeSport",
+  "description": "Radar PWA d'ofertes en botigues de roba i calçat esportiu ordenat per urgència, marques, proximitat i música ambiental.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
